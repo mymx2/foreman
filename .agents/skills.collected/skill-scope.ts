@@ -165,6 +165,7 @@ const GROUPS: SkillGroup[] = [
     skills: [
       "office-pro",
       "tencentos-expert",
+      "tencent-docs",
       "sql-parser-cst",
       "webgpu-threejs-tsl",
       "shadowbot-cli",

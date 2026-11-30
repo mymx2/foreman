@@ -394,6 +394,7 @@ vpx skills add dgreenheck/webgpu-claude-skill --skill webgpu-threejs-tsl --agent
 vpx skills add ./skills/wps-data-pipeline --agent openclaw -p -y
 ```
 
+> `tencent-docs` 为手动收集维护，无 skills.sh 安装命令；**依赖腾讯文档插件（连接器）提供鉴权与工具调用**，技能本身只承载知识（档位、参数、踩坑、流程），不含连接与凭据。
 > `tencentos-expert` 为手动收集，无 skills.sh 安装命令。
 > `shadowbot-cli` 为个人创建（基于官方 shadowbot.shell-cli，需影刀 6.3+ 客户端），无 skills.sh 安装命令。
 > `kdocs-skill`、`wps-skills` 不安装：前者的取数通道依赖 OAuth/Token，企业账号走不通；后者在 Windows 上是 PowerShell 调 COM，与本仓 `wps-data-pipeline` 重复。两者的可用部分已并入该技能。
@@ -405,6 +406,7 @@ vpx skills add ./skills/wps-data-pipeline --agent openclaw -p -y
 | 技能 | 来源 | 一句话 |
 |------|------|--------|
 | `webgpu-threejs-tsl` | dgreenheck/webgpu-claude-skill | Three.js WebGPU + TSL 着色器 |
+| `tencent-docs` | 本地维护（吸收官方 skill 包 + 插件端清单 + 引擎端点实测） | 腾讯文档在线协作：Word/表格/幻灯片/智能表格/智能文档/收集表 + Page 上云；含插件端 251 条工具索引与引擎端点 144 条增量能力 |
 | `wps-data-pipeline` | 本地实现 | 金山文档云表格取数 → 本机 WPS 处理：云端只读下载 + 条件导出/快照指纹；本机 COM 批量读写、透视、保真导 PDF |
 | `office-pro` | 本地维护 | Office 专业工具链：pdfkit 50+ 命令 PDF 处理 + 公文/财务/排版规范 + DOCX/XLSX/PDF 质检脚本 + PPTX 程序化校验流程 |
 | `tencentos-expert` | 手动收集 | TencentOS 服务器运维诊断 |
