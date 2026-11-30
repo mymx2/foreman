@@ -164,6 +164,7 @@ const GROUPS: SkillGroup[] = [
     title: "# 其他技能清单",
     skills: [
       "office-pro",
+      "wps-data-pipeline",
       "tencentos-expert",
       "tencent-docs",
       "sql-parser-cst",
